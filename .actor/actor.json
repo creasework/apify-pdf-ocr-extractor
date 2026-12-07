@@ -1,0 +1,17 @@
+{
+  "actorSpecification": 1,
+  "name": "pdf-text-tesseract-ocr-extractor",
+  "title": "PDF Text, Metadata & Tesseract OCR Extractor (50 MB)",
+  "description": "Extract clean text, metadata & run multi-language Tesseract OCR on scanned or native PDFs up to 50 MB. Ideal for invoices, contracts & RAG pipelines.",
+  "version": "1.0",
+  "meta": {
+    "templateId": "js-empty"
+  },
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  },
+  "dockerfile": "../Dockerfile",
+  "readme": "../README.md"
+}

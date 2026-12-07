@@ -1,0 +1,79 @@
+{
+  "actorSpecification": 1,
+  "fields": {
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "type": "object",
+    "properties": {
+      "url": {
+        "type": "string",
+        "title": "PDF URL"
+      },
+      "pages": {
+        "type": [
+          "integer",
+          "null"
+        ],
+        "title": "Pages"
+      },
+      "chars": {
+        "type": "integer",
+        "title": "Characters"
+      },
+      "ocrUsed": {
+        "type": "boolean",
+        "title": "OCR Used"
+      },
+      "text": {
+        "type": "string",
+        "title": "Extracted Text"
+      },
+      "metadata": {
+        "type": "object",
+        "title": "PDF Metadata"
+      }
+    },
+    "required": [
+      "url",
+      "text"
+    ]
+  },
+  "views": {
+    "overview": {
+      "title": "Overview",
+      "transformation": {
+        "fields": [
+          "url",
+          "pages",
+          "chars",
+          "ocrUsed",
+          "text"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "url": {
+            "label": "PDF URL",
+            "format": "link"
+          },
+          "pages": {
+            "label": "Pages",
+            "format": "number"
+          },
+          "chars": {
+            "label": "Chars",
+            "format": "number"
+          },
+          "ocrUsed": {
+            "label": "OCR",
+            "format": "boolean"
+          },
+          "text": {
+            "label": "Extracted Text",
+            "format": "text"
+          }
+        }
+      }
+    }
+  }
+}

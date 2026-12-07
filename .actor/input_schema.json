@@ -1,0 +1,40 @@
+{
+  "title": "PDF & OCR Extractor Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "pdfUrls": {
+      "title": "PDF URLs",
+      "type": "array",
+      "description": "Public HTTP(S) URLs of PDF documents (up to 50 MB each) to extract text or OCR.",
+      "editor": "stringList",
+      "default": [
+        "https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf"
+      ]
+    },
+    "ocr": {
+      "title": "Enable Tesseract OCR fallback",
+      "type": "boolean",
+      "description": "Run Tesseract OCR automatically on scanned/image-only PDF pages.",
+      "default": true,
+      "editor": "checkbox"
+    },
+    "lang": {
+      "title": "OCR Language",
+      "type": "string",
+      "description": "Tesseract language code (e.g. eng, fra, deu, spa, eng+fra).",
+      "default": "eng",
+      "editor": "textfield"
+    },
+    "shotmintApiKey": {
+      "title": "Custom Shotmint API Key (optional)",
+      "type": "string",
+      "description": "Leave blank to use built-in credits automatically.",
+      "editor": "textfield",
+      "isSecret": true
+    }
+  },
+  "required": [
+    "pdfUrls"
+  ]
+}

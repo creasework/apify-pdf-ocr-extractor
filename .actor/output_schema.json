@@ -1,0 +1,14 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "PDF Extraction Output",
+  "description": "Extracted PDF text, page count, OCR status, and document metadata.",
+  "type": "object",
+  "properties": {
+    "overview": {
+      "type": "string",
+      "title": "Extracted PDFs Overview",
+      "description": "Extracted text and metadata for each processed PDF.",
+      "template": "{{links.apiDefaultDatasetUrl}}/items?view=overview"
+    }
+  }
+}

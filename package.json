@@ -1,0 +1,15 @@
+{
+  "name": "apify-pdf-ocr-extractor",
+  "version": "1.0.0",
+  "description": "Extract clean text, metadata & run multi-language Tesseract OCR on scanned or native PDFs up to 50 MB. Ideal for invoices, contracts & RAG pipelines.",
+  "type": "commonjs",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "node src/main.js"
+  },
+  "dependencies": {
+    "apify": "^3.4.0"
+  },
+  "author": "Creasework <hello@creasework.com>",
+  "license": "MIT"
+}
